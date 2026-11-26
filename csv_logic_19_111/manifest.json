@@ -1,0 +1,113 @@
+{
+    "client":  "19.111",
+    "files":  {
+                  "alliance_badges.csv":  {
+                                              "size":  1613,
+                                              "sha256":  "e3810c80100e0f45f8e7eb8274aad318a9ebbce8312574634d764d00eebf5772"
+                                          },
+                  "alliance_roles.csv":  {
+                                             "size":  617,
+                                             "sha256":  "901f41322d532b60b462fff9a74d8a106cdc317046992b3111232f67ff35f6ec"
+                                         },
+                  "area_effects.csv":  {
+                                           "size":  10090,
+                                           "sha256":  "79000bbdf952e6f06f713beacb48e3e9fcc478f94de4717501ba378e3ea2454e"
+                                       },
+                  "bosses.csv":  {
+                                     "size":  1075,
+                                     "sha256":  "1ed315f506895412ff5b51a4ebccae2b05b56a5819ba90ec221a17dea151b499"
+                                 },
+                  "campaign.csv":  {
+                                       "size":  9770,
+                                       "sha256":  "7be435574cf7adbd6b8a179d7f3ac682af2d5d003225c8393644ab1b301d48f9"
+                                   },
+                  "cards.csv":  {
+                                    "size":  23024,
+                                    "sha256":  "2ca35a694f42ed586daec12e307dc92ee4ef8bdb6a70493adfe810150e46a4df"
+                                },
+                  "characters.csv":  {
+                                         "size":  34301,
+                                         "sha256":  "0c06f4fffdfb0feb1f6b51d827ab9aefade13605e4c5266ae8db357721e4388f"
+                                     },
+                  "globals.csv":  {
+                                      "size":  1797,
+                                      "sha256":  "52414d12106713d33d768b5da8675faa94ed9205834c9ad2683a497ca4513c20"
+                                  },
+                  "items.csv":  {
+                                    "size":  3793,
+                                    "sha256":  "15cf538b5d705b65b0d0df3888ae8ad2b96315a2a6074890e54e4bea156f1e63"
+                                },
+                  "locales.csv":  {
+                                      "size":  12701,
+                                      "sha256":  "223794a77ebbcd2885c2600dbdad3d303a0b447d1c8b1beba64c63dd3c99a5f4"
+                                  },
+                  "locations.csv":  {
+                                        "size":  36546,
+                                        "sha256":  "9f0b7510233078f82943230c18ae3fffdfefd7345eed1be0b5b251a4b84d3c7d"
+                                    },
+                  "map_blocks.csv":  {
+                                         "size":  4554,
+                                         "sha256":  "d35e7ac41950adeb9637caf8cecc1a4e28190beebcdd8846f0731f09b1222d4b"
+                                     },
+                  "maps.csv":  {
+                                   "size":  222349,
+                                   "sha256":  "df77806f342c66ce8e6be0e098c873f432b4d27dd389c3971b0f9a1bcf0564d5"
+                               },
+                  "messages.csv":  {
+                                       "size":  561,
+                                       "sha256":  "64e1a0d6f7a087b86dffa7eb169a0ca07202d3e8f66538abd83f3527af020f08"
+                                   },
+                  "milestones.csv":  {
+                                         "size":  33453,
+                                         "sha256":  "112c4e3d33d8605b99e3a790eb9e6658340a6db30a8a6545ecde7d528bc8fe89"
+                                     },
+                  "name_colors.csv":  {
+                                          "size":  427,
+                                          "sha256":  "29f455f8a00174d3ffd41a045dea0dd7e9b147fb0fd356a2c3afa092e441d090"
+                                      },
+                  "pins.csv":  {
+                                   "size":  577,
+                                   "sha256":  "4ba259b42a5a0c0389397bb739a7320b2a5b9b2211d17152ebeccfc5ad1e325d"
+                               },
+                  "player_thumbnails.csv":  {
+                                                "size":  2632,
+                                                "sha256":  "1d77dc09aa53df98aac2655f08dd95a1d140d77b1dd9ead4ef9488bc5ed4b427"
+                                            },
+                  "projectiles.csv":  {
+                                          "size":  39868,
+                                          "sha256":  "48f6188a456fa5a35c5965c9f663551a9eb97b7908467b71c05e7fc6562517d0"
+                                      },
+                  "regions.csv":  {
+                                      "size":  5666,
+                                      "sha256":  "8c845f0dc280b16d7da415a5e011a8441ba3f427626de5aea01718928e7f2ad7"
+                                  },
+                  "resources.csv":  {
+                                        "size":  1045,
+                                        "sha256":  "6f41255365af3d8cdcefb3529be0c208b3f4a99aad9230db0f07f64ace381b1e"
+                                    },
+                  "skills.csv":  {
+                                     "size":  15790,
+                                     "sha256":  "545e9d272c96fae9daab0ebf98c1c26f21f7c8d6b5c02c430b91f593b3ea8188"
+                                 },
+                  "skin_confs.csv":  {
+                                         "size":  45791,
+                                         "sha256":  "8284462a4a59ed05638f12bfd113bedb65df6f9834747ec8475400c74667be8e"
+                                     },
+                  "skins.csv":  {
+                                    "size":  20360,
+                                    "sha256":  "243eecf39612e3d7d2955eff6a9387a619b1a49f06a50d7788d506f5f8643058"
+                                },
+                  "skinsrarity.csv":  {
+                                          "size":  118,
+                                          "sha256":  "04c5dc7818ffc741b2a7a3560a89c2d454cef0b5f92e013444e20053e4eb5b32"
+                                      },
+                  "themes.csv":  {
+                                     "size":  865,
+                                     "sha256":  "8b31dc503ed16da21b2da85b9fcdf1c1e19a2ee4dba29a7bb861b250fd3db890"
+                                 },
+                  "tiles.csv":  {
+                                    "size":  2370,
+                                    "sha256":  "ddc104ea351191b79894aefb2ec33e11f98726b312181da348abbc23691133f7"
+                                }
+              }
+}
